@@ -1,0 +1,33 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0F172A"/>
+  <circle cx="1000" cy="120" r="210" fill="#06B6D4" fill-opacity="0.18"/>
+  <circle cx="130" cy="540" r="260" fill="#2563EB" fill-opacity="0.26"/>
+  <g opacity="0.12">
+    <path d="M0 90H1200" stroke="white"/>
+    <path d="M0 180H1200" stroke="white"/>
+    <path d="M0 270H1200" stroke="white"/>
+    <path d="M0 360H1200" stroke="white"/>
+    <path d="M0 450H1200" stroke="white"/>
+    <path d="M0 540H1200" stroke="white"/>
+    <path d="M120 0V630" stroke="white"/>
+    <path d="M240 0V630" stroke="white"/>
+    <path d="M360 0V630" stroke="white"/>
+    <path d="M480 0V630" stroke="white"/>
+    <path d="M600 0V630" stroke="white"/>
+    <path d="M720 0V630" stroke="white"/>
+    <path d="M840 0V630" stroke="white"/>
+    <path d="M960 0V630" stroke="white"/>
+    <path d="M1080 0V630" stroke="white"/>
+  </g>
+  <rect x="84" y="84" width="112" height="112" rx="30" fill="url(#paint0_linear)"/>
+  <text x="112" y="156" fill="white" font-family="Arial, sans-serif" font-size="48" font-weight="800">JU</text>
+  <text x="84" y="284" fill="white" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">J&amp;U.Content</text>
+  <text x="88" y="356" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="34" font-weight="600">安全なAI活用・GPTs設計・業務支援ツール開発</text>
+  <text x="88" y="424" fill="#93C5FD" font-family="Arial, sans-serif" font-size="24" font-weight="700">AI Safety / GPTs / System Tools</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="84" y1="84" x2="196" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+</svg>
