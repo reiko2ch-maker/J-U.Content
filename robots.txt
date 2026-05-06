@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://reiko2ch-maker.github.io/J-U.Content/sitemap.xml
